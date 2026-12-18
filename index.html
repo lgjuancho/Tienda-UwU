@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07070b">
+  <title>[sin nombre] | Tienda en línea</title>
+  <meta name="description" content="Tienda en línea. Compra tus productos de forma rápida y segura.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Fondo animado (negro · morado · verde) -->
+  <div class="fondo-animado" aria-hidden="true">
+    <span class="orbe orbe-1"></span>
+    <span class="orbe orbe-2"></span>
+    <span class="orbe orbe-3"></span>
+  </div>
+
+  <!-- Toda la página se construye aquí desde constructor.js -->
+  <div id="app"></div>
+
+  <noscript>
+    <p style="padding:2rem;text-align:center;color:#fff">Activa JavaScript para ver la tienda.</p>
+  </noscript>
+
+  <!-- ORDEN DE CARGA (no lo cambies):
+       1) Sectores de configuración  2) Utilidades  3) Carrito  4) Constructor  5) Arranque -->
+  <script src="imagenes.js"></script>
+  <script src="precios.js"></script>
+  <script src="informacion.js"></script>
+  <script src="utilidades.js"></script>
+  <script src="carrito.js"></script>
+  <script src="constructor.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
